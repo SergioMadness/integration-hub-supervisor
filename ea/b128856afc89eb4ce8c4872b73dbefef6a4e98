@@ -1,0 +1,71 @@
+src/Services/Supervisor.php
+  s_13528991700ed1::t_40bf226da610e8 8,77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.71",
+  "base_commit_sha": "eab128856afc89eb4ce8c4872b73dbefef6a4e98",
+  "prompts": {},
+  "sessions": {
+    "s_13528991700ed1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25530-447c-7883-a063-f811bc2adc11",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "SergioMadness <madness.sergio@gmail.com>",
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "input_tokens": 53882,
+          "output_tokens": 4761,
+          "cache_read_tokens": 1665920,
+          "cache_write_5m_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "assistant_messages": 14,
+          "turns": 6,
+          "ai_wall_ms": 161307,
+          "first_ts": "2026-12-08T12:00:03.061Z",
+          "last_ts": "2026-12-08T12:02:53.062Z",
+          "session_total_output_tokens": 4761
+        }
+      ],
+      "tools": [
+        {
+          "tool": "exec",
+          "model": "gpt-6.2-astra",
+          "calls": 16,
+          "result_chars": 335127,
+          "result_input_tokens": 52881,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 3744
+        },
+        {
+          "tool": "send_message",
+          "model": "gpt-6.2-astra",
+          "calls": 4,
+          "result_chars": 0,
+          "result_input_tokens": 717,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 797
+        },
+        {
+          "tool": "spawn_agent",
+          "model": "gpt-6.2-astra",
+          "calls": 2,
+          "result_chars": 29,
+          "result_input_tokens": 5,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 104
+        }
+      ],
+      "context_at_start_tokens": 95843,
+      "accepted_lines": 2,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "84cb1916-2123-4a4a-bdae-204439676f0a"
+}
