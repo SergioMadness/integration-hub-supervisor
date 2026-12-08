@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace professionalweb\IntegrationHub\Supervisor\Services;
 
 use Exception;
+use Illuminate\Support\Arr;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\EventData;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Traits\UseFlowRepository;
 use professionalweb\IntegrationHub\IntegrationHubCommon\Interfaces\ProcessResponse;
@@ -73,7 +74,7 @@ class Supervisor implements ISupervisor
         $currentStep = $request->getCurrentStep();
         $nextStep = null;
         if (!empty($currentStep) && $flow->isConditional($currentStep)) {
-            $nextStepId = array_first($this->getFilter()->filter($flow->getCondition($currentStep), $request->getData()));
+            $nextStepId = Arr::first($this->getFilter()->filter($flow->getCondition($currentStep), $request->getData()));
             $nextStep = $nextStepId !== null ? $flow->getNode($nextStepId) : null;
         } else {
             $nextStep = $flow->getNext($currentStep);
